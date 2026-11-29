@@ -10,8 +10,8 @@
               patched-glfw = pkgs.fetchFromGitHub {
                 owner = "Moraxyc";
                 repo = "nixpkgs";
-                rev = "lwjgl-glfw";
-                sha256 = "sha256-L295Y5AgtyTTaMlTAkKdo/NNwD2bZR3TsL9tSLJvqIk=";
+                rev = "ce6e84faa4fdeb74c3f356260297fde1ad1a4637"; # "lwjgl-glfw";
+                sha256 = "sha256-GMyVQXkCWErYKzGO7QBsVTkma3r3ZT/cJxY42/1wFX8=";
               };
             in
             pkgs.callPackage "${patched-glfw}/pkgs/by-name/gl/glfw3-minecraft/package.nix" {

@@ -36,29 +36,29 @@
         enable = true;
         enableDefaultConfig = false;
 
-        matchBlocks =
+        settings =
           let
-            identityFile = [
+            IdentityFile = [
               "${sshKeyLocation}/yubikey_primary"
               "${sshKeyLocation}/yubikey_secondary"
             ];
           in
           {
             "mattidragon.dev" = {
-              hostname = "mattidragon.dev";
-              user = "matti";
-              inherit identityFile;
-              identityAgent = "none";
+              HostName = "mattidragon.dev";
+              User = "matti";
+              inherit IdentityFile;
+              IdentityAgent = "none";
             };
             "github.com" = {
-              hostname = "github.com";
-              user = "matti";
-              inherit identityFile;
-              identityAgent = "none";
+              HostName = "github.com";
+              User = "matti";
+              inherit IdentityFile;
+              IdentityAgent = "none";
             };
             "server.yrttimaa" = {
-              hostname = "server.yrttimaa";
-              user = "truenas_admin";
+              HostName = "server.yrttimaa";
+              User = "truenas_admin";
             };
           };
       };

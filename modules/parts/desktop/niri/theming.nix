@@ -7,12 +7,6 @@ wrapperArgs: {
 
       };
       config = {
-        programs.regreet.settings = {
-          background.path = "${config.custom.login-wallpaper}";
-          background.fit = "Cover";
-          GTK.application_prefer_dark_theme = true;
-        };
-
         services.displayManager.noctalia-greeter.settings = {
           appearance = {
             hide_logo = true;
