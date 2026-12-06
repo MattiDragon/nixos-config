@@ -14,7 +14,12 @@
   flake.modules.homeManager.core =
     { pkgs, ... }:
     {
-      programs.micro.enable = true;
+      programs.micro = {
+        enable = true;
+        settings = {
+          colorscheme = "simple";
+        };
+      };
 
       home.sessionVariables = {
         EDITOR = "micro";
